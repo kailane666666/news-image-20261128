@@ -13,5 +13,35 @@ The program (`main.py`) copies the committed `entry.png` to the output
 directory and verifies the copy byte for byte, so two runs always produce
 the same file. The drawing program itself lives outside this repository.
 
-Stories: being verified against Reuters (first reported 28 November 2026);
-the final list is in the image itself.
+Stories (all first reported 28 November 2026, verified against Reuters):
+
+1. Saudi intercepts Houthi missiles (Middle East)
+2. Ukraine drone war escalates (Europe)
+3. Taiwan votes in local elections (Asia)
+4. Myanmar school strike kills 30 (Asia)
+5. Labor ousted in Victoria (Oceania)
+6. Trump token WLFI crashes 50% (USA)
+7. Iran rial nears 3 million (Middle East)
+8. France marches draw fewer (Europe)
+9. Eight nations press PA vote (Middle East)
+10. Wall Street rebounds (USA)
+11. Black Friday sales hit $13.1bn (USA)
+12. Netanyahu offers unity deal (Middle East)
+13. MSF staff killed in Gaza (Middle East)
+14. Armed group seizes ship off Yemen (Middle East)
+15. Afghan school blast kills 7 (Asia)
+16. India warns inflation may rise (Asia)
+17. India police hose Meta protest (Asia)
+18. Greece rescues 1,000 migrants (Europe)
+19. Saab lands $492m radar order (Europe)
+20. EU delays hybrid CO2 rules (Europe)
+21. UK pensions hit by cyberattack (Europe)
+22. Albania protest turns violent (Europe)
+23. Court backs UK on Falklands oil (Latin America)
+24. Algeria votes in local polls (Africa)
+25. South Africa buries Mlambo-Ngcuka (Africa)
+26. New Zealand on top in Test (Oceania)
+27. Bethlehem hopes for tourists (Middle East)
+28. China's J-35A lands in Zhuhai (Asia)
+29. Iran warns Iraq over US (Middle East)
+30. Malinin wins NHK Trophy (Asia)
